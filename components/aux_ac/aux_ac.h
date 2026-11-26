@@ -105,7 +105,7 @@ namespace esphome
             static constexpr const char* ANTIFUNGUS = "Antifungus";
 
             /// минимальная и максимальная температура в градусах Цельсия, ограничения самого кондиционера
-            static constexpr const float AC_MIN_TEMPERATURE = 16.0;
+            static constexpr const float AC_MIN_TEMPERATURE = 8.0;
             static constexpr const float AC_MAX_TEMPERATURE = 32.0;
             /// Target temperature step, Celsius degrees
             static constexpr const float AC_TEMPERATURE_STEP = 0.5;
